@@ -1,0 +1,10 @@
+{
+  "name": "shopease",
+  "version": "0.1.0",
+  "description": "ShopEase demo online store (zero-dependency Node app used for the QA project)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.13.0" },
+  "license": "UNLICENSED",
+  "private": true
+}
